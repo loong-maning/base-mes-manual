@@ -1,0 +1,709 @@
+{
+  "run": "2026-12-10T09-47-13-015Z",
+  "origin": "http://127.0.0.1:15180/",
+  "menus": [
+    {
+      "name": "概览",
+      "href": "/"
+    },
+    {
+      "name": "操作日志",
+      "href": "/monitor/operlog"
+    },
+    {
+      "name": "登录日志",
+      "href": "/monitor/logininfor"
+    },
+    {
+      "name": "在线用户",
+      "href": "/monitor/online"
+    },
+    {
+      "name": "任务调度",
+      "href": "/monitor/job"
+    },
+    {
+      "name": "服务监控",
+      "href": "/monitor/server"
+    },
+    {
+      "name": "缓存监控",
+      "href": "/monitor/cache"
+    },
+    {
+      "name": "Druid 监控",
+      "href": "/monitor/druid"
+    },
+    {
+      "name": "个人文件",
+      "href": "/files"
+    },
+    {
+      "name": "我的消息",
+      "href": "/inbox"
+    }
+  ],
+  "pages": [
+    {
+      "name": "概览",
+      "href": "/",
+      "sourceKey": null,
+      "screenshot": "screenshots/2026-12-10T09-47-13-015Z/____/001-analytics-inventory.png",
+      "formScreenshot": null,
+      "buttons": [
+        "系统管理",
+        "系统监控",
+        "系统工具",
+        "基础数据",
+        "物料库存",
+        "销售管理",
+        "生产管理",
+        "质量管理",
+        "生产分析",
+        "Aadmin",
+        "刷新工作台",
+        "查询",
+        "重置"
+      ],
+      "fields": [
+        "业务工作台",
+        "平台工作台",
+        "工单号",
+        "产品编码",
+        "工单状态"
+      ],
+      "status": "页面已截图；操作结果未验证"
+    },
+    {
+      "name": "操作日志",
+      "href": "/monitor/operlog",
+      "sourceKey": "monitor/operlog",
+      "screenshot": "screenshots/2026-12-10T09-47-13-015Z/____/002-monitor-operlog.png",
+      "formScreenshot": null,
+      "buttons": [
+        "系统管理",
+        "系统监控",
+        "系统工具",
+        "基础数据",
+        "物料库存",
+        "销售管理",
+        "生产管理",
+        "质量管理",
+        "生产分析",
+        "Aadmin",
+        "搜索",
+        "重置",
+        "删除",
+        "清空",
+        "导出",
+        "详细",
+        "详细",
+        "详细",
+        "详细",
+        "详细",
+        "详细",
+        "详细",
+        "详细",
+        "详细"
+      ],
+      "fields": [
+        "系统模块",
+        "操作人员",
+        "请求参数",
+        "类型",
+        "状态",
+        "操作时间",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "status": "页面已截图；操作结果未验证"
+    },
+    {
+      "name": "登录日志",
+      "href": "/monitor/logininfor",
+      "sourceKey": "monitor/logininfor",
+      "screenshot": "screenshots/2026-12-10T09-47-13-015Z/____/003-monitor-logininfor.png",
+      "formScreenshot": null,
+      "buttons": [
+        "系统管理",
+        "系统监控",
+        "系统工具",
+        "基础数据",
+        "物料库存",
+        "销售管理",
+        "生产管理",
+        "质量管理",
+        "生产分析",
+        "Aadmin",
+        "搜索",
+        "重置",
+        "删除",
+        "清空",
+        "导出"
+      ],
+      "fields": [
+        "登录地址",
+        "用户名称",
+        "状态",
+        "登录时间",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "status": "页面已截图；操作结果未验证"
+    },
+    {
+      "name": "在线用户",
+      "href": "/monitor/online",
+      "sourceKey": "monitor/online",
+      "screenshot": "screenshots/2026-12-10T09-47-13-015Z/____/004-monitor-online.png",
+      "formScreenshot": null,
+      "buttons": [
+        "系统管理",
+        "系统监控",
+        "系统工具",
+        "基础数据",
+        "物料库存",
+        "销售管理",
+        "生产管理",
+        "质量管理",
+        "生产分析",
+        "Aadmin",
+        "搜索",
+        "重置",
+        "强退",
+        "强退",
+        "强退",
+        "强退"
+      ],
+      "fields": [
+        "登录地址",
+        "用户名称"
+      ],
+      "status": "页面已截图；操作结果未验证"
+    },
+    {
+      "name": "任务调度",
+      "href": "/monitor/job",
+      "sourceKey": "monitor/job",
+      "screenshot": "screenshots/2026-12-10T09-47-13-015Z/____/005-monitor-job.png",
+      "formScreenshot": "screenshots/2026-12-10T09-47-13-015Z/____/005-monitor-job-form.png",
+      "buttons": [
+        "系统管理",
+        "系统监控",
+        "系统工具",
+        "基础数据",
+        "物料库存",
+        "销售管理",
+        "生产管理",
+        "质量管理",
+        "生产分析",
+        "Aadmin",
+        "搜索",
+        "重置",
+        "新增",
+        "修改",
+        "删除",
+        "导出",
+        "日志"
+      ],
+      "fields": [
+        "任务名称",
+        "任务组名",
+        "任务状态",
+        ""
+      ],
+      "status": "页面已截图；操作结果未验证"
+    },
+    {
+      "name": "服务监控",
+      "href": "/monitor/server",
+      "sourceKey": "monitor/server",
+      "screenshot": "screenshots/2026-12-10T09-47-13-015Z/____/006-monitor-server.png",
+      "formScreenshot": null,
+      "buttons": [
+        "系统管理",
+        "系统监控",
+        "系统工具",
+        "基础数据",
+        "物料库存",
+        "销售管理",
+        "生产管理",
+        "质量管理",
+        "生产分析",
+        "Aadmin"
+      ],
+      "fields": [],
+      "status": "页面已截图；操作结果未验证"
+    },
+    {
+      "name": "缓存监控",
+      "href": "/monitor/cache",
+      "sourceKey": "monitor/cache",
+      "screenshot": "screenshots/2026-12-10T09-47-13-015Z/____/007-monitor-cache.png",
+      "formScreenshot": null,
+      "buttons": [
+        "系统管理",
+        "系统监控",
+        "系统工具",
+        "基础数据",
+        "物料库存",
+        "销售管理",
+        "生产管理",
+        "质量管理",
+        "生产分析",
+        "Aadmin"
+      ],
+      "fields": [],
+      "status": "页面已截图；操作结果未验证"
+    },
+    {
+      "name": "Druid 监控",
+      "href": "/monitor/druid",
+      "sourceKey": "monitor/druid",
+      "screenshot": "screenshots/2026-12-10T09-47-13-015Z/____/008-monitor-druid.png",
+      "formScreenshot": null,
+      "buttons": [
+        "系统管理",
+        "系统监控",
+        "系统工具",
+        "基础数据",
+        "物料库存",
+        "销售管理",
+        "生产管理",
+        "质量管理",
+        "生产分析",
+        "Aadmin",
+        "刷新快照",
+        "中心数据库已初始化中心库 · mysqlplatform",
+        "Base MES Local Business已初始化工厂业务库 · mysqlLocal Demo Factorybusiness:1",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情"
+      ],
+      "fields": [],
+      "status": "页面已截图；操作结果未验证"
+    },
+    {
+      "name": "个人文件",
+      "href": "/files",
+      "sourceKey": null,
+      "screenshot": "screenshots/2026-12-10T09-47-13-015Z/files/009-files.png",
+      "formScreenshot": null,
+      "buttons": [
+        "系统管理",
+        "系统监控",
+        "系统工具",
+        "基础数据",
+        "物料库存",
+        "销售管理",
+        "生产管理",
+        "质量管理",
+        "生产分析",
+        "Aadmin",
+        "刷新",
+        "下载",
+        "删除"
+      ],
+      "fields": [
+        "",
+        "",
+        ""
+      ],
+      "status": "页面已截图；操作结果未验证"
+    },
+    {
+      "name": "我的消息",
+      "href": "/inbox",
+      "sourceKey": null,
+      "screenshot": "screenshots/2026-12-10T09-47-13-015Z/inbox/010-inbox.png",
+      "formScreenshot": null,
+      "buttons": [
+        "系统管理",
+        "系统监控",
+        "系统工具",
+        "基础数据",
+        "物料库存",
+        "销售管理",
+        "生产管理",
+        "质量管理",
+        "生产分析",
+        "Aadmin",
+        "刷新"
+      ],
+      "fields": [],
+      "status": "页面已截图；操作结果未验证"
+    }
+  ],
+  "unmatchedSourcePages": [
+    {
+      "key": "analytics/orders",
+      "title": "工单分析",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "analytics/overview",
+      "title": "生产分析总览",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "analytics/people",
+      "title": "人员分析",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "analytics/process",
+      "title": "工序分析",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "analytics/quality",
+      "title": "质量分析",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "basic/bomExplosion",
+      "title": "物料BOM展开",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "basic/equipment",
+      "title": "equipment",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "basic/materialCategory",
+      "title": "materialCategory",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "basic/materials",
+      "title": "物料管理",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "basic/safetyStock",
+      "title": "safetyStock",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "basic/unitMeasure",
+      "title": "unitMeasure",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "basic/workshop",
+      "title": "workshop",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "basic/workstation",
+      "title": "workstation",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "dv/dvSubject",
+      "title": "dvSubject",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "production/analytics",
+      "title": "boards[board].title",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "production/mesExecutionAssignment",
+      "title": "mesExecutionAssignment",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "production/mesOperationUser",
+      "title": "mesOperationUser",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "production/mesProductionExecution",
+      "title": "生产执行",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "production/operation",
+      "title": "operation",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "production/plan",
+      "title": "plan",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "production/productionInput",
+      "title": "扫码生产领料",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "production/productionReceipt",
+      "title": "生产入库",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "production/productionReport",
+      "title": "生产数量管理",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "production/productionReporting",
+      "title": "生产报工",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "production/routing",
+      "title": "工艺路线",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "production/workorder",
+      "title": "生产工单",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "purchase/purchaseReferencePrice",
+      "title": "purchaseReferencePrice",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "purchase/purchaseSupplier",
+      "title": "purchaseSupplier",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "quality/productionDefect",
+      "title": "不良品管理",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "sales/customer",
+      "title": "customer",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "sales/order",
+      "title": "order",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "system/autocode",
+      "title": "自动编码规则",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "system/config",
+      "title": "参数设置",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "system/datasource",
+      "title": "业务数据源",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "system/dept",
+      "title": "部门管理",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "system/dict",
+      "title": "字典管理",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "system/factory",
+      "title": "工厂管理",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "system/menu",
+      "title": "菜单管理",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "system/message",
+      "title": "消息管理",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "system/notice",
+      "title": "通知公告",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "system/openApiClient",
+      "title": "OpenAPI 应用",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "system/post",
+      "title": "岗位管理",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "system/role",
+      "title": "角色管理",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "system/user",
+      "title": "用户管理",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "system/user/profile",
+      "title": "个人资料",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "tool/swagger",
+      "title": "系统接口",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "wm/inboundDocuments",
+      "title": "inboundDocuments",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "wm/outboundDocuments",
+      "title": "outboundDocuments",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "wm/stockTransfers",
+      "title": "stockTransfers",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "wm/wmInventory",
+      "title": "库存查询",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    },
+    {
+      "key": "wm/wmWarehouse",
+      "title": "仓库管理",
+      "reason": "当前账号菜单未匹配；可能为隐藏页、权限限制或自定义路由"
+    }
+  ],
+  "note": "同一浏览器内手动登录；只导航和截图，不提交业务写入"
+}
